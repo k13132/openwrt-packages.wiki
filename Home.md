@@ -4,7 +4,7 @@ Welcome to the openwrt-packages wiki!
 
 ## Prerequisites
 
-* Compilation with **glibc** and **libstdc++**
+* Compilation with **glibc** and **libstdc++** required by numpy
 
 ## Known Issues
 
